@@ -1,6 +1,7 @@
 <p align="center"><img src="screenshots/logo.png" alt="AnyDesk 2026 logo" width="96"></p>
 <h1 align="center">AnyDesk 2026</h1>
 <p align="center">Remote desktop client for Windows that connects by AnyDesk ID or from an address book, with unattended access, file manager, Wake-on-LAN and privacy mode</p>
+<p align="center"><b>AnyDesk 2026 9.8.6 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-BSD--3--Clause-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
@@ -121,6 +122,14 @@ Sessions use TLS 1.2 with RSA 2048-bit key exchange and AES 256-bit encryption, 
 Account holders get session reports in the my.anydesk II portal, and screen recording can be turned on from the session toolbar or forced through a permission profile so every session on that machine is saved to a folder.
 
 </details>
+
+<details>
+<summary>Where can I download AnyDesk 2026 for Windows 11/10?</summary>
+
+Use the download button on this page — it opens the AnyDesk 2026 9.8.6 offline installer guide for Windows 10/11 (x64) with system requirements, screenshots and FAQ. Keywords: anydesk 2026 free download, anydesk 2026 download for Windows.
+
+</details>
+
 
 ## Notes
 

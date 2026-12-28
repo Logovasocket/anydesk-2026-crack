@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cc/download_anydesk-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 AnyDesk 2026 is the current Windows build of the AnyDesk remote access client. Version 9.8.6 was published on 17 December 2026 and is the single AnyDesk.exe offered on the vendor download page for Windows, about 8.7 MB. The same executable runs in portable mode with no installation, or installs as a Windows service so the machine can be reached unattended. The 9.8.6 release redesigned the Accept window, fixed a blank window that appeared when signing in a Windows user, and added an account type for AnyDesk On-Premises; the 9.8.5 build before it closed a security issue involving unintended program execution during installation.
@@ -25,7 +25,7 @@ A session starts from a nine-digit AnyDesk ID and password, from the address boo
 ![AnyDesk address book listing saved remote clients with search, tags and connection shortcuts](screenshots/anydesk-2026-1.png)
 
 <p align="center">
-  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cc/download_anydesk-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -139,7 +139,7 @@ Use the download button on this page — it opens the AnyDesk 2026 9.8.6 offline
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cc/download_anydesk-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 

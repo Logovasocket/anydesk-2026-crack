@@ -1,12 +1,14 @@
 <p align="center"><img src="screenshots/logo.png" alt="AnyDesk 2026 logo" width="96"></p>
 <h1 align="center">AnyDesk 2026</h1>
 <p align="center">Remote desktop client for Windows that connects by AnyDesk ID or from an address book, with unattended access, file manager, Wake-on-LAN and privacy mode</p>
-<p align="center"><b>AnyDesk 2026 9.8.6 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
+<p align="center"><b>AnyDesk 2026 9.8.6 — free download for Windows 10/11 (full version, offline installer, x64) · Updated December 2026</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-BSD--3--Clause-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
   <img alt="Version" src="https://img.shields.io/badge/version-9.8.6-informational">
 </p>
+
+<p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
@@ -18,33 +20,34 @@ A session starts from a nine-digit AnyDesk ID and password, from the address boo
 
 ## Screenshots
 
-![AnyDesk main window with the New Session field, Your Address panel and status indicators](screenshots/anydesk_main_window.png)
+![AnyDesk main window with the New Session field, Your Address panel and status indicators](screenshots/anydesk-2026-2.png)
 
-![AnyDesk address book listing saved remote clients with search, tags and connection shortcuts](screenshots/anydesk_address_book.png)
+![AnyDesk address book listing saved remote clients with search, tags and connection shortcuts](screenshots/anydesk-2026-1.png)
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-## What's inside
+## Features
+
 
 - **Session by ID or address book:** Connect with an AnyDesk ID and password, from saved address book entries with tags, or through session requests that are queued and approved on the remote side.
-
 - **Portable or installed:** The single executable runs without installation and without admin rights, or installs as a Windows service with autostart for unattended access.
-
 - **File manager and transfer:** A two-pane file manager copies files and folders in both directions during a session, and clipboard text stays in sync between the two machines.
-
 - **Wake-on-LAN and remote printing:** Wake a sleeping machine on the same network through Wake-on-LAN, and print documents to the printer at either end of the session.
-
 - **Privacy mode and permission profiles:** Privacy mode blanks the remote monitor while a session is active, and permission profiles decide up front what a session may do: control, clipboard, file transfer, sound or printing.
-
 - **Security controls:** Two-factor authentication, whitelists that only allow listed IDs, session approval with Accept or Reject, password rules and a whitelist-only screen frame for locked down machines.
-
 - **Collaboration tools:** Text chat, a shared whiteboard, session invitations for extra participants and screen recording of active sessions for later review.
-
 - **Management and REST API:** The my.anydesk II portal manages users, permissions, namespaces and group policies, while the REST API and custom clients handle deployments and branding.
 
-## How it works
+## What's new in 9.8.6
+
+- **Session by ID or address book**
+- **Portable or installed**
+- **File manager and transfer**
+- **Wake-on-LAN and remote printing**
+
+## How to install
 
 1. Press the download button on this page and save the AnyDesk installer for Windows from the landing page; the same file is used for portable and installed modes.
 2. Run the executable to start in portable mode, or click Install AnyDesk to put it in Program Files and register the service; the installed mode can start with Windows.
@@ -138,6 +141,13 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
+
+
+*Search tags: anydesk 2026 · anydesk 2026 free download · anydesk 2026 full version · anydesk 2026 offline installer · anydesk 2026 windows 11 · anydesk 2026 windows 10 · anydesk 2026 setup · anydesk 2026 x64*
+
+## Credits
+
+This guide and its screenshots were prepared by independent maintainers. Windows is a trademark of Microsoft Corporation. All product names, logos, and brands are property of their respective owners.
 
 ## License
 

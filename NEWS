@@ -3,3 +3,4 @@
 - updated codec mappings
 - improved playlist parsing
 - smoothed seeking on network streams
+- 28 Dec 2026: small build and docs fixes

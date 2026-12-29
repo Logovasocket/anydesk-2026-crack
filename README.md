@@ -30,7 +30,6 @@ A session starts from a nine-digit AnyDesk ID and password, from the address boo
 
 ## Features
 
-
 - **Session by ID or address book:** Connect with an AnyDesk ID and password, from saved address book entries with tags, or through session requests that are queued and approved on the remote side.
 - **Portable or installed:** The single executable runs without installation and without admin rights, or installs as a Windows service with autostart for unattended access.
 - **File manager and transfer:** A two-pane file manager copies files and folders in both directions during a session, and clipboard text stays in sync between the two machines.
@@ -133,7 +132,6 @@ Use the download button on this page — it opens the AnyDesk 2026 9.8.6 offline
 
 </details>
 
-
 ## Notes
 
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
@@ -141,9 +139,6 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="https://software-expert.cc/download_anydesk-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
-
-
-*Search tags: anydesk 2026 · anydesk 2026 free download · anydesk 2026 full version · anydesk 2026 offline installer · anydesk 2026 windows 11 · anydesk 2026 windows 10 · anydesk 2026 setup · anydesk 2026 x64*
 
 ## Credits
 

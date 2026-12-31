@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AnyDesk 2026 troubleshooting</title>
-<meta name="description" content="Common fixes for AnyDesk 2026.">
+<title>AnyDesk connection fails or stays on initializing</title>
+<meta name="description" content="Check the connection status, network ports, clock and service state before changing AnyDesk security settings.">
 <link rel="canonical" href="https://logovasocket.github.io/anydesk-2026-crack/troubleshooting.html">
 <style>
 :root{color-scheme:light}
@@ -32,8 +32,21 @@ ul.guides li{margin:.45rem 0}
 <div class="paper">
 <nav><a href="index.html"><strong>AnyDesk Guide</strong></a><a href="https://github.com/Logovasocket/anydesk-2026-crack">View on GitHub</a></nav>
 <main>
-<h1>AnyDesk 2026 troubleshooting</h1>
-<p>Check the <a href="faq.html">FAQ</a> and the official sources.</p>
+<h1>AnyDesk connection fails or stays on initializing</h1>
+<p class="lead">Common checks for AnyDesk 2026 on Windows. Change one setting at a time and note the original value so you can roll back.</p>
+<h2>1. The session shows Initializing or never connects</h2>
+<p>Ask the other side to confirm the address shown in their AnyDesk window and whether they accepted the request. Outgoing connections need internet access only. Check that the PC clock is correct and that no firewall blocks the service.</p>
+<h2>2. AnyDesk does not start as a service for unattended access</h2>
+<p>Open Settings → Security and set a password for unattended access. Then install AnyDesk as a service with the installer&#x27;s option or from the menu (Install AnyDesk as service). Reboot and check that the service shows as running.</p>
+<h2>3. Text is small or the remote screen is blurry</h2>
+<p>In the session toolbar open the display settings and choose Fit to window or a lower resolution. Enable hardware acceleration for smoother video, and check the remote monitor scaling in Windows display settings.</p>
+<h2>4. File transfer is slow or blocked</h2>
+<p>The free plan limits transfer features and some networks throttle large transfers. Test with a single small file. If the session is via a relay server, direct connections on the local network are faster.</p>
+<h2>5. You forgot the unattended password</h2>
+<p>It cannot be read back from the app. Reset it in Settings → Security on the remote machine, or reinstall there; a new password is required to restore unattended access.</p>
+<h2>6. Remove AnyDesk and its configuration</h2>
+<p>Uninstall from Settings → Apps, then delete <code>%ProgramData%\AnyDesk</code> and <code>%APPDATA%\AnyDesk</code>. The portable EXE stores nothing after the program is closed.</p>
+<p>See also <a href="faq.html">FAQ</a> · <a href="install.html">installation</a> · <a href="index.html">all guides</a></p>
 </main>
 <footer>Independent documentation. Product names and trademarks belong to their respective owners. <a href="https://github.com/Logovasocket/anydesk-2026-crack">Repository</a> · <a href="index.html">Home</a></footer>
 </div>
